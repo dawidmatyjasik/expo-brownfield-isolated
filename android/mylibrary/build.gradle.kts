@@ -14,7 +14,7 @@ reactBrownfield {
      * This will be available from `com.callstack.react.brownfield` version > 3.0.0
      * It takes care of linking expo dependencies like expo-image with your AAR module.
      */
-    // isExpo = true
+    isExpo = true
 }
 
 react {

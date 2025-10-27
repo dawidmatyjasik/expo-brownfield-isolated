@@ -6,7 +6,6 @@ set -e
 trap 'echo "Build interrupted"; exit 1' INT
 
 pushd android
-./gradlew clean
 ./gradlew mylibrary:bundleReleaseAar
 ./gradlew mylibrary:bundleDebugAar
 

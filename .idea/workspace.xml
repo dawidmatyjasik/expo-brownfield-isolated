@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="NONE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="960c42da-9b8c-4f8c-8ea1-4b0960a12b1b" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/blank-android/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/blank-android/.idea/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/blank-android/.idea/.name" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/blank-android/.idea/AndroidProjectSystem.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/blank-android/.idea/compiler.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/blank-android/.idea/deploymentTargetSelector.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/blank-android/.idea/gradle.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/blank-android/.idea/migrations.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/blank-android/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/blank-android/.idea/runConfigurations.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/blank-android/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/blank-android/app/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/blank-android/app/build.gradle.kts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/blank-android/app/proguard-rules.pro" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/blank-android/app/src/androidTest/java/com/softwaremansion/blankandroid/ExampleInstrumentedTest.kt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/blank-android/app/src/main/AndroidManifest.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/blank-android/app/src/main/java/com/softwaremansion/blankandroid/MainActivity.kt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/blank-android/app/src/main/res/drawable/ic_launcher_background.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/blank-android/app/src/main/res/drawable/ic_launcher_foreground.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/blank-android/app/src/main/res/layout/activity_main.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/blank-android/app/src/main/res/mipmap-anydpi-v26/ic_launcher.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/blank-android/app/src/main/res/mipmap-anydpi-v26/ic_launcher_round.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/blank-android/app/src/main/res/mipmap-hdpi/ic_launcher.webp" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/blank-android/app/src/main/res/mipmap-hdpi/ic_launcher_round.webp" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/blank-android/app/src/main/res/mipmap-mdpi/ic_launcher.webp" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/blank-android/app/src/main/res/mipmap-mdpi/ic_launcher_round.webp" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/blank-android/app/src/main/res/mipmap-xhdpi/ic_launcher.webp" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/blank-android/app/src/main/res/mipmap-xhdpi/ic_launcher_round.webp" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/blank-android/app/src/main/res/mipmap-xxhdpi/ic_launcher.webp" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/blank-android/app/src/main/res/mipmap-xxhdpi/ic_launcher_round.webp" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/blank-android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.webp" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/blank-android/app/src/main/res/mipmap-xxxhdpi/ic_launcher_round.webp" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/blank-android/app/src/main/res/values-night/themes.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/blank-android/app/src/main/res/values/colors.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/blank-android/app/src/main/res/values/strings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/blank-android/app/src/main/res/values/themes.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/blank-android/app/src/main/res/xml/backup_rules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/blank-android/app/src/main/res/xml/data_extraction_rules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/blank-android/app/src/test/java/com/softwaremansion/blankandroid/ExampleUnitTest.kt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/blank-android/build.gradle.kts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/blank-android/gradle.properties" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/blank-android/gradle/libs.versions.toml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/blank-android/gradle/wrapper/gradle-wrapper.jar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/blank-android/gradle/wrapper/gradle-wrapper.properties" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/blank-android/gradlew" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/blank-android/gradlew.bat" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/blank-android/settings.gradle.kts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/scripts/build-aar.sh" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.yarn/install-state.gz" beforeDir="false" afterPath="$PROJECT_DIR$/.yarn/install-state.gz" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/mylibrary/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/mylibrary/build.gradle.kts" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/mylibrary/consumer-rules.pro" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/mylibrary/proguard-rules.pro" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/mylibrary/src/androidTest/java/com/example/mylibrary/ExampleInstrumentedTest.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/mylibrary/src/main/AndroidManifest.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/mylibrary/src/main/java/com/example/mylibrary/RNFragment.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/mylibrary/src/main/java/com/example/mylibrary/RNViewFactory.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/mylibrary/src/main/java/com/example/mylibrary/ReactNativeHostManager.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/mylibrary/src/test/java/com/example/mylibrary/ExampleUnitTest.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/settings.gradle" beforeDir="false" afterPath="$PROJECT_DIR$/android/settings.gradle" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/(tabs)/_layout.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/app/(tabs)/_layout.tsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ios/expoapptest.xcodeproj/project.pbxproj" beforeDir="false" afterPath="$PROJECT_DIR$/ios/expoapptest.xcodeproj/project.pbxproj" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/package.json" beforeDir="false" afterPath="$PROJECT_DIR$/package.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/yarn.lock" beforeDir="false" afterPath="$PROJECT_DIR$/yarn.lock" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="ClangdSettings">
+    <option name="formatViaClangd" value="false" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "associatedIndex": 2
+}]]></component>
+  <component name="ProjectId" id="34eGBD7T0vH7W11AAFawBlLsHL1" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.cidr.known.project.marker": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.readMode.enableVisualFormatting": "true",
+    "cf.first.check.clang-format": "false",
+    "cidr.known.project.marker": "true",
+    "git-widget-placeholder": "main",
+    "last_opened_file_path": "/Users/dawidspisak/Documents/projects/personal/android-aar",
+    "settings.editor.selected.configurable": "AndroidSdkUpdater"
+  }
+}]]></component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="960c42da-9b8c-4f8c-8ea1-4b0960a12b1b" name="Changes" comment="" />
+      <created>1761566486541</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1761566486541</updated>
+    </task>
+    <servers />
+  </component>
+</project>
