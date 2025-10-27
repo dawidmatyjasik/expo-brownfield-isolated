@@ -51,8 +51,9 @@ android {
         jvmTarget = "17"
     }
     publishing {
-        multipleVariants {
-            allVariants()
+        singleVariant("release") {
+            withSourcesJar()
+            withJavadocJar()
         }
     }
 }
@@ -100,13 +101,13 @@ publishing {
             artifactId = "rnbrownfield"
             version = "0.0.1-local"
             afterEvaluate {
-                from(components.getByName("default"))
+                from(components.getByName("release"))
             }
 
             pom {
                 withXml {
                     /**
-                     * As a result of `from(components.getByName("default")` all of the project
+                     * As a result of `from(components.getByName("release")` all of the project
                      * dependencies are added to `pom.xml` file. We do not need the react-native
                      * third party dependencies to be a part of it as we embed those dependencies.
                      */

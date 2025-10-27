@@ -38,7 +38,7 @@ android {
 }
 
 dependencies {
-    implementation("com.expoapp:mylibrary:0.0.1-local")
+    implementation("com.expoapp:rnbrownfield:0.0.1-local")
     implementation(libs.androidx.core.ktx)
     implementation(libs.androidx.appcompat)
     implementation(libs.material)
